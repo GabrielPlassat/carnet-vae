@@ -1,0 +1,7 @@
+{
+ "VAE-01": {"nom": "VAE de test", "masse_vehicule": 25, "masse_personne": 75, "charge": 0, "crr": 0.008, "cda": 0.6, "part_moteur": 0.6, "puissance_moteur": 500, "coupure_kmh": 25, "rendement": 0.75, "regen": 0, "capacite_wh": 500},
+ "CARGO-01": {"nom": "Vélo cargo électrique (type)", "masse_vehicule": 45, "masse_personne": 75, "charge": 40, "crr": 0.01, "cda": 0.75, "part_moteur": 0.7, "puissance_moteur": 600, "coupure_kmh": 25, "rendement": 0.75, "regen": 0, "capacite_wh": 600},
+ "TRI-01": {"nom": "Tricycle caréné à pédales (type)", "masse_vehicule": 90, "masse_personne": 75, "charge": 20, "crr": 0.01, "cda": 0.6, "part_moteur": 0.75, "puissance_moteur": 750, "coupure_kmh": 25, "rendement": 0.78, "regen": 0, "capacite_wh": 1000},
+ "L6-01": {"nom": "Quadricycle léger L6e (type)", "masse_vehicule": 350, "masse_personne": 75, "charge": 20, "crr": 0.013, "cda": 0.9, "part_moteur": 1, "puissance_moteur": 6000, "coupure_kmh": null, "rendement": 0.8, "regen": 0.3, "capacite_wh": 5500},
+ "L7-01": {"nom": "Quadricycle lourd L7e (type)", "masse_vehicule": 500, "masse_personne": 75, "charge": 50, "crr": 0.013, "cda": 1.0, "part_moteur": 1, "puissance_moteur": 12000, "coupure_kmh": null, "rendement": 0.82, "regen": 0.4, "capacite_wh": 10000}
+}
